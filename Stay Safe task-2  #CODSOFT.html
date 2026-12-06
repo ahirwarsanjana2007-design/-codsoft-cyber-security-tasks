@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>PhishGuard - Stay Safe From Phishing</title>
+    <style>
+        body { font-family: Arial; text-align: center; background: #eef2ff; }
+        h1 { color: #1e3a8a; }
+        .card { background: white; margin: 15px auto; padding: 15px; width: 80%; border-radius: 10px; cursor: pointer; border: 2px solid #1e3a8a; }
+        button { padding: 10px 20px; background: #1e3a8a; color: white; border: none; border-radius: 5px; }
+    </style>
+</head>
+
+<body>
+    <h1>Phishing Awarness Program</h1>
+    <p>Can you identify which Email is fake?</p>
+
+    <div class="card" onclick="checkAnswer('phishing')">
+        <h3>Email 1</h3>
+        <p>Subject: Your Bank Account Has Been Blocked! Click Now</p>
+        <p>From: support@hdfc-bank-verify.com</p>
+    </div>
+
+    <div class="card" onclick="chechAnswer('safe')">
+        <h3>Email 2</h3>
+        <p>Subject: Your Class is Tomorrow at 10 AM</p>
+        <p>From: teacher@college.edu</p>
+    </div>
+
+    <h2 id="result"></h2>
+    <button onclick="showTips()">Show Safety Tips</button>
+    <p id="tips"></p>
+
+    <script>
+        function chechAnswer(type) {
+            if (type === 'phishing') {
+                document.getElementById('result').innerText = "Correct! This is Phishing. It uses fear, a fake link and a fake domain.";
+            } else {
+                document.getElementById('result').innerText = "This is safe. It has no link and no threat.";
+            }
+        }
+        function showTips() {
+            document.getElementById('tips').innerText = "1. Do not click on unknown links. 2. Always check the sender email carefully. 3. Bank never asks for your password.";
+        }
+    </script>
+</body>
+</html>
