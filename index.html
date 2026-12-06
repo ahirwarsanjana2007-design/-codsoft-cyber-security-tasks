@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>PhishGuard - Stay Safe From Phishing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>PhishGuard</h1>
+    <p>Can you identify which email is fake?</p>
+
+    <div class="card" onclick="chechAnswer('phishing')">
+        <h3>Email 1</h3>
+        <p>Subject: Your Bank Account Has Been Blocked! Click Now</p>
+        <p>From: support@hdfc-bank-verify.com</p>
+    </div>
+
+    <div class="card" onclick="chechAnswer('phishing')">
+        <p>Subject: Your Class is Tomorrow at 10 AM</p>
+        <p>From: teacher@college.edu</p>
+    </div>
+
+    <h2 id="result"></h2>
+    <button onclick="showTips()">Show Safety Tips</button>
+    <p id="tips"></p>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
