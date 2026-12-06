@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Packet Analyzer - Network Security</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Network Packet Analyzer</h1>
+    <p>Click Start to capture packets like Wireshark</p>
+
+    <button onclick="startCapture()">Start Capture</button>
+    <button onclick="stopCapture()">Stop Capture</button>
+    <button onclick="cleanPackets()">Clear</button>
+
+    <h3>Total Packets: <span id="count">0</span></h3>
+
+    <table>
+        <tr>
+            <th>No.</th>
+            <th>Source IP</th>
+            <th>Destination IP</th>
+            <th>Protocol</th>
+            <th>Status</th>
+        </tr>
+    </table>
+    <div id="packetList"></div>
+
+    <h2 id="result"></h2>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
