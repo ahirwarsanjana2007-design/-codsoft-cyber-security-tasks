@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Secure File Sharing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Secure File Sharing</h1>
+    <p>Share your files safely with password protection</p>
+
+    <div class="box">
+        <h2>Upload File</h2>
+        <label>File Name:</label><br>
+        <input type="text" id="fileName" placeholder="Example: notes.pdf"><br><br>
+
+        <label>Choose File:</label><br>
+        <input type="password" id="password" placeholder="Enter secret password"><br><br>
+
+        <button onclick="generateLink()">Generate Secure Link</button>
+        <h3 id="linkResult"></h3>
+    </div>
+
+    <div class="box">
+        <h2>Access Shared File</h2>
+        <label>Enter Password to Unlock:</label><br>
+        <input type="password" id="checkPassword" placeholder="Enter password"><br><br>
+        <button onclick="unlockFile()">Unlock & Download</button>
+        <h3 id="UnlockResult"></h3>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
